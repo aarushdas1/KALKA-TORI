@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kalka-Tori | Handloom sarees and custom orders, Bangalore</title>
+<meta name="description" content="Kalka-Tori sells handloom sarees and takes custom orders from Electronic City, Bangalore. Delivery across India. Order on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--indigo:#7a0f1a;--zari:#b8862e;--zari-l:#f0dca6;--ivory:#fef3e1;--madder:#a8741f;--ink:#2b1a1a;
+ --display:'Rozha One',Georgia,serif;--body:'Karla','Segoe UI',Arial,sans-serif}
+*{box-sizing:border-box}
+.brand{display:block}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);font-size:1.1rem;line-height:1.65;color:var(--ink);background:var(--ivory)}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.15;margin:0 0 .5em;color:var(--indigo)}
+h1{font-size:clamp(2.3rem,6vw,4.2rem)} h2{font-size:clamp(1.8rem,4vw,2.5rem)} h3{font-size:1.25rem}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--zari);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+.btn{display:inline-block;padding:.7em 1.5em;border-radius:4px;font:inherit;font-weight:700;text-decoration:none;border:2px solid var(--indigo);cursor:pointer}
+.btn-p{background:var(--indigo);color:var(--ivory)} .btn-p:hover{background:#9b1c2c}
+.btn-o{background:transparent;color:var(--indigo)} .btn-o:hover{background:var(--zari-l)}
+
+header{position:sticky;top:0;z-index:20;background:var(--ivory);border-bottom:3px solid var(--zari)}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:16px}
+.brand{font-family:var(--display);font-size:1.6rem;color:var(--indigo);text-decoration:none}
+nav ul{list-style:none;display:flex;gap:24px;margin:0;padding:0}
+nav a{text-decoration:none;font-weight:600} nav a:hover{color:var(--madder)}
+#mb{display:none;background:none;border:2px solid var(--indigo);color:var(--indigo);border-radius:4px;padding:.3em .8em;font:inherit;cursor:pointer}
+
+.hero{padding:56px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero p{max-width:30em;font-size:1.2rem}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:1.5rem}
+.hero img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;border:6px solid var(--zari-l);display:block}
+
+.about{background:var(--indigo);color:var(--ivory)}
+.about h2{color:var(--zari-l)}
+.brand img{height:54px;width:auto;display:block}
+.flogo{height:64px;width:auto;display:block;margin-bottom:12px;border-radius:6px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.about dl{margin:0} .about dt{font-weight:700;color:var(--zari-l)} .about dd{margin:0 0 .9em}
+
+.grid{columns:3 220px;column-gap:14px}
+.grid button{display:block;width:100%;padding:0;margin:0 0 14px;border:0;background:none;cursor:zoom-in;break-inside:avoid}
+.grid img{width:100%;display:block;border-radius:4px}
+dialog{border:0;padding:0;background:transparent;max-width:min(92vw,560px)}
+dialog::backdrop{background:rgba(20,20,40,.85)}
+dialog img{width:100%;max-height:88vh;object-fit:contain;border-radius:4px;display:block}
+dialog form{position:absolute;top:8px;right:8px}
+dialog form button{background:var(--ivory);border:0;border-radius:50%;width:40px;height:40px;font-size:1.3rem;cursor:pointer}
+
+.steps{list-style:none;counter-reset:s;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.steps li{counter-increment:s;border-top:4px solid var(--zari);padding-top:14px}
+.steps li::before{content:counter(s);font-family:var(--display);font-size:2rem;color:var(--madder);display:block}
+.pol{background:var(--zari-l)}
+.pol ul{margin:0;padding-left:1.2em}
+
+form.c label{display:block;font-weight:600;margin-top:14px}
+input,select,textarea{width:100%;padding:.7em;border:2px solid #bfb39a;border-radius:4px;font:inherit;background:#fff}
+input:focus,select:focus,textarea:focus{border-color:var(--indigo)}
+#fm{min-height:1.5em;font-weight:600;color:var(--indigo)}
+footer{background:#3d0710;color:#e8e3d4;padding:28px 0;font-size:.95rem}
+footer a{color:var(--zari-l)}
+@media (max-width:760px){
+ #mb{display:block}
+ nav{display:none;position:absolute;left:0;right:0;top:75px;background:var(--ivory);padding:12px 20px 20px;border-bottom:3px solid var(--zari)}
+ nav.open{display:block} nav ul{flex-direction:column;gap:12px}
+ .hero .wrap,.cols{grid-template-columns:1fr} section{padding:52px 0}
+ .hero img{aspect-ratio:1/1}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top"><img src="images/logo.png" alt="Kalka-Tori Sarees"></a>
+  <button id="mb" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+   <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#order">How to order</a></li>
+    <li><a href="#contact">Contact</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <h1>Handloom sarees, chosen and made to order.</h1>
+   <p>Kalka-Tori sells handloom sarees from Bangalore, with custom orders and delivery across India. Prices start at ₹500.</p>
+   <div class="cta">
+    <a class="btn btn-p wa" href="#contact">Order on WhatsApp</a>
+    <a class="btn btn-o" href="#gallery">See the sarees</a>
+   </div>
+  </div>
+  <img src="images/saree-13.jpg" alt="Purple saree with a gold zari border and woven motifs, folded on a white cloth with green plants">
+ </div>
+</section>
+
+<section id="about" class="about">
+ <div class="wrap cols">
+  <div>
+   <h2>About Kalka-Tori</h2>
+   <p>Kalka-Tori is a home-run saree business in Electronic City, Bangalore. We sell handloom sarees for women and take custom orders, so you can ask for the colour, border and budget you have in mind.</p>
+   <p>Most of our customers order online. You can also visit us in person after messaging us to fix a time.</p>
+  </div>
+  <dl>
+   <dt>Prices</dt><dd>₹500 to ₹5,000, depending on the type of saree</dd>
+   <dt>Where</dt><dd>Electronic City, Bangalore (visits by prior message)</dd>
+   <dt>Delivery</dt><dd>Shipping across India</dd>
+   <dt>Returns</dt><dd>Exchanges and returns if needed. Please ask us about the conditions before you order.</dd>
+  </dl>
+ </div>
+</section>
+
+<section id="gallery">
+ <div class="wrap">
+  <h2>Gallery</h2>
+  <p>Tap a photo to see it larger. To ask about a saree, message us on WhatsApp with its photo.</p>
+  <div class="grid" id="g"></div>
+ </div>
+</section>
+
+<section id="order" class="pol">
+ <div class="wrap">
+  <h2>How to order</h2>
+  <ol class="steps">
+   <li><h3>Choose</h3>Pick a saree from the gallery, or tell us what you want made.</li>
+   <li><h3>Message us</h3>Send the photo or your idea on WhatsApp.</li>
+   <li><h3>Confirm</h3>We tell you the price and details, and you confirm the order.</li>
+   <li><h3>Receive</h3>We ship across India, or you can collect from us in Bangalore.</li>
+  </ol>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="wrap cols">
+  <div>
+   <h2>Contact us</h2>
+   <p>Fill in the form and it opens WhatsApp with your message ready to send.</p>
+   <form class="c" id="f" novalidate>
+    <label for="n">Your name</label>
+    <input id="n" autocomplete="name" required>
+    <label for="t">What are you looking for?</label>
+    <select id="t"><option>A saree from the gallery</option><option>A custom order</option><option>An exchange or return</option><option>Something else</option></select>
+    <label for="m">Your message</label>
+    <textarea id="m" rows="4" required></textarea>
+    <p id="fm" role="status"></p>
+    <button class="btn btn-p" type="submit">Send on WhatsApp</button>
+   </form>
+  </div>
+  <div>
+   <h2>Visit or message</h2>
+   <p>We are based in Electronic City, Bangalore. We share the full address when you message us.</p>
+   <p><a class="btn btn-o wa" href="#contact">Chat on WhatsApp</a></p>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <img class="flogo" src="images/logo.png" alt="Kalka-Tori Sarees">
+  <p>Kalka-Tori, Electronic City, Bangalore.</p>
+  <p>Website made as a student project for the business, with the owner's permission.</p>
+ </div>
+</footer>
+
+<dialog id="d"><form method="dialog"><button aria-label="Close photo">×</button></form><img id="di" alt=""></dialog>
+
+<script>
+// 1. REPLACE with the real WhatsApp number: country code + number, no spaces or + (example: 919876543210)
+var WA='918792014605';
+var link=function(t){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(t)};
+document.querySelectorAll('a.wa').forEach(function(a){a.href=link('Hi Kalka-Tori, I would like to know more about your sarees.');a.target='_blank';a.rel='noopener'});
+
+// 2. Gallery: [file name in images/, description]
+var P=[
+['saree-13.jpg','Purple saree with a gold zari border'],
+['saree-04.jpg','Colourful sarees in sky blue, pink, white and gold'],
+['saree-03.jpg','Blue saree with stitched patchwork squares, and hand-painted sarees'],
+['saree-10.jpg','Teal and black saree with a green and gold border'],
+['saree-09.jpg','Navy sarees with batik flower and leaf prints'],
+['saree-11.jpg','Red and mauve saree with a gold border'],
+['saree-05.jpg','Yellow and blue sarees with gold leaf motifs'],
+['saree-07.jpg','Striped multicolour saree and a blue saree with a gold border'],
+['saree-14.jpg','Black saree with a wide gold border'],
+['saree-01.jpg','Teal, navy and cream sarees with woven and printed borders'],
+['saree-15.jpg','Green saree with a gold border'],
+['saree-16.jpg','Blue and white saree with a gold leaf motif, and a cream saree'],
+['saree-02.jpg','Mustard, peach and yellow sarees with gold motifs'],
+['saree-12.jpg','Royal blue saree with a gold border'],
+['saree-08.jpg','Navy saree with lime-gold motifs, with orange, red and blue sarees behind'],
+['saree-06.jpg','Purple, green, navy and blue sarees with gold motifs'],
+['saree-17.jpg','Yellow and cream saree with a gold border']
+];
+var g=document.getElementById('g'),d=document.getElementById('d'),di=document.getElementById('di');
+P.forEach(function(p){
+  var b=document.createElement('button'),i=document.createElement('img');
+  b.type='button';b.setAttribute('aria-label','View larger: '+p[1]);
+  i.src='images/'+p[0];i.alt=p[1];i.loading='lazy';
+  b.appendChild(i);
+  b.addEventListener('click',function(){di.src=i.src;di.alt=p[1];d.showModal()});
+  g.appendChild(b);
+});
+d.addEventListener('click',function(e){if(e.target===d)d.close()});
+
+// mobile menu
+var mb=document.getElementById('mb'),nav=document.getElementById('nav');
+mb.addEventListener('click',function(){var o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');mb.setAttribute('aria-expanded','false')}});
+
+// form -> WhatsApp
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();
+  var n=document.getElementById('n').value.trim(),m=document.getElementById('m').value.trim(),t=document.getElementById('t').value,s=document.getElementById('fm');
+  if(!n||!m){s.style.color='#a3322c';s.textContent='Please enter your name and a message.';return}
+  s.style.color='';s.textContent='Opening WhatsApp...';
+  window.open(link('Hi Kalka-Tori, I am '+n+'. I am looking for: '+t+'. '+m),'_blank','noopener');
+});
+</script>
+</body>
+</html>
